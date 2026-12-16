@@ -1,0 +1,1 @@
+@extends('layouts.store') @section('content')<main class="wrap section"><h1>Wishlist</h1><div class="products">@forelse($products as $p)@include('partials.product-card',['p'=>$p])@empty<div class="empty">Belum ada produk tersimpan. <a href="{{ route('shop') }}">Jelajahi katalog</a></div>@endforelse</div></main>@endsection

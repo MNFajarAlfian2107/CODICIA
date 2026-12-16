@@ -1,0 +1,26 @@
+
+/*
+|--------------------------------------------------------------------------
+| CODICIA - Main CSS
+|--------------------------------------------------------------------------
+| Entry point untuk Vite.
+| CSS utama toko tetap menggunakan public/assets/css/store.css.
+|--------------------------------------------------------------------------
+*/
+
+:root {
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+}

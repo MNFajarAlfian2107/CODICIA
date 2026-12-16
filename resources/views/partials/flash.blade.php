@@ -1,0 +1,2 @@
+@php($showErr = $errors->any() && !session('auth_panel'))
+@if(session('success')||session('error')||$showErr)<div class="wrap messages" role="status">@if(session('success'))<div class="alert success">{{ session('success') }}</div>@endif @if(session('error'))<div class="alert error">{{ session('error') }}</div>@endif @if($showErr)<div class="alert error">@foreach($errors->all() as $error)<div>{{ $error }}</div>@endforeach</div>@endif</div>@endif

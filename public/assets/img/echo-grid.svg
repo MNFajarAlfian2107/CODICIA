@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+<rect width="800" height="900" fill="#e9e7df"/>
+<path d="M270 165L335 120H465L530 165L625 270L570 330L520 280V735H280V280L230 330L175 270Z" fill="#171717"/>
+<rect x="350" y="145" width="100" height="18" rx="9" fill="#e9e7df"/>
+<g transform="translate(320 340)">
+<rect width="160" height="220" fill="none" stroke="#e7ff00" stroke-width="8"/>
+<path d="M0 40L160 40M0 80L160 80M0 120L160 120M0 160L160 160M40 0V220M80 0V220M120 0V220" stroke="#e7ff00" stroke-width="3"/>
+<circle cx="80" cy="110" r="42" fill="#e7ff00"/>
+<text x="80" y="118" text-anchor="middle" font-family="Arial" font-size="20" font-weight="900">C</text>
+</g>
+<text x="400" y="620" text-anchor="middle" fill="#fff" font-family="Arial" font-size="28" font-weight="900" letter-spacing="8">ECHO GRID</text>
+<text x="400" y="650" text-anchor="middle" fill="#aaa" font-family="Arial" font-size="13" letter-spacing="5">CODICIA / 002</text>
+<text x="45" y="850" font-family="Arial" font-size="17" letter-spacing="4">SYSTEM WEAR / 2026</text>
+</svg>

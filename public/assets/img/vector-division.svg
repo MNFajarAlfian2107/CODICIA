@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+<rect width="800" height="900" fill="#d9d7cf"/>
+<path d="M270 165L335 120H465L530 165L625 270L570 330L520 280V735H280V280L230 330L175 270Z" fill="#f4f3ee" stroke="#111" stroke-width="4"/>
+<path d="M205 430L595 245V330L205 515Z" fill="#111"/>
+<path d="M205 535L595 350V405L205 590Z" fill="#e7ff00" stroke="#111" stroke-width="3"/>
+<text x="400" y="485" text-anchor="middle" fill="#fff" font-family="Arial" font-size="42" font-weight="900" letter-spacing="6">VECTOR</text>
+<text x="400" y="525" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="700" letter-spacing="9">DIVISION</text>
+<text x="400" y="625" text-anchor="middle" fill="#111" font-family="Arial" font-size="13" letter-spacing="4">CODICIA / DROP 02</text>
+<text x="45" y="850" font-family="Arial" font-size="17" letter-spacing="4">CUT / MOVE / REPEAT</text>
+</svg>

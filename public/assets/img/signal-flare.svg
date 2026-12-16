@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+<rect width="800" height="900" fill="#bdbab1"/>
+<path d="M270 165L335 120H465L530 165L625 270L570 330L520 280V735H280V280L230 330L175 270Z" fill="#242424" stroke="#111" stroke-width="4"/>
+<g transform="translate(400 420)">
+<circle r="155" fill="none" stroke="#e7ff00" stroke-width="9"/>
+<circle r="105" fill="none" stroke="#fff" stroke-width="5"/>
+<circle r="55" fill="#e7ff00" stroke="#111" stroke-width="7"/>
+<path d="M-185 0H185M0-185V185" stroke="#e7ff00" stroke-width="4"/>
+<path d="M-130-130L130 130M130-130L-130 130" stroke="#fff" stroke-width="3"/>
+</g>
+<text x="400" y="615" text-anchor="middle" fill="#fff" font-family="Arial" font-size="27" font-weight="900" letter-spacing="6">SIGNAL FLARE</text>
+<text x="400" y="650" text-anchor="middle" fill="#ddd" font-family="Arial" font-size="12" letter-spacing="5">TECHNICAL SERIES / 003</text>
+<text x="45" y="850" font-family="Arial" font-size="17" letter-spacing="4">CODICIA / SIGNAL SYSTEM</text>
+</svg>

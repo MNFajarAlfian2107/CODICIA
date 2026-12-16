@@ -1,0 +1,6 @@
+<div class="auth-divider"><span>atau masuk dengan</span></div><div class="social-grid">@foreach(['google'=>'Google','facebook'=>'Facebook'] as $provider=>$label)
+@php($enabled=config('services.'.$provider.'.client_id')&&config('services.'.$provider.'.client_secret')&&config('services.'.$provider.'.redirect'))
+@if($enabled)<a class="btn outline" href="{{ route('social.redirect',$provider) }}">@else<button class="btn outline" type="button" disabled title="OAuth belum dikonfigurasi">@endif
+@if($provider==='google')<svg viewBox="0 0 48 48" width="21" height="21" aria-hidden="true"><path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.7-.4-4H24v7.7h11a9.4 9.4 0 0 1-4.1 6.2v5h6.6c3.9-3.6 6.1-8.8 6.1-14.9z"/><path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5a12.3 12.3 0 0 1-18.3-6.4H5.8v5.2A20 20 0 0 0 24 44z"/><path fill="#FBBC05" d="M12.6 27.7a12 12 0 0 1 0-7.4v-5.2H5.8a20 20 0 0 0 0 17.8z"/><path fill="#EA4335" d="M24 11.9c3 0 5.8 1 7.9 3.1l5.9-5.9A19.2 19.2 0 0 0 24 4 20 20 0 0 0 5.8 15.1l6.8 5.2A12 12 0 0 1 24 11.9z"/></svg>@else<span class="facebook-logo" aria-hidden="true">f</span>@endif {{ $label }}
+@if($enabled)</a>@else</button>@endif @endforeach</div>
+@if(!config('services.google.client_id')||!config('services.facebook.client_id'))<p class="social-note">Login sosial tersedia setelah OAuth dikonfigurasi.</p>@endif
